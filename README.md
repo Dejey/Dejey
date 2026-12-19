@@ -55,6 +55,10 @@ Stick-figure animator for telling stories: pose characters, add speech bubbles a
 <a href="https://github.com/Dejey/sticktales">code</a>
 </td>
 <td width="50%" valign="top">
+<a href="https://dejey.github.io/bug-day/"><img src="images/bug-day.jpg" alt="A day in the life of a bug"></a>
+<h3><a href="https://dejey.github.io/bug-day/">A Day in the Life of a Bug</a></h3>
+Live one whole day as Dot the ladybug in a giant garden: go to Bug School, help the garden bugs with favors, and get home by 9 PM while dodging giant feet, a bird, a frog and a spider.<br>
+<a href="https://github.com/Dejey/bug-day">code</a>
 </td>
 </tr>
 </table>
